@@ -1,6 +1,6 @@
 # Yassine Rogui
 
-**Design Authority CX / CCaaS · Fondateur d'[ExpertiaX](https://expertiax.com)** · Paris · Mohammedia
+**Design Authority CX / CCaaS · Fondateur d'[ExpertiaX](https://expertiax.com)** · Paris · Casablanca
 
 Je sécurise les programmes de centres de contact critiques, de l'architecture jusqu'à la mise en production : migrations Genesys Cloud BYOC, audits de configuration, plans de continuité, assistants IA et automatisation.
 
