@@ -6,7 +6,7 @@ Je sécurise les programmes de centres de contact critiques, de l'architecture j
 
 *Design Authority for contact-centre programmes: Genesys Cloud migrations, configuration audits, business continuity, AI assistants and automation. French, English.*
 
-| 17+ ans | 400+ | Certifications |
+| 19+ ans | 400+ | Certifications |
 |---|---|---|
 | en CX, CCaaS et Cloud | projets de migration IT | Genesys Cloud Implementation & Administration · AWS Cloud Practitioner · PMP |
 
